@@ -1,0 +1,591 @@
+{
+  "format": 1,
+  "restore": {
+    "C:\\Users\\srira\\OneDrive\\Desktop\\E-COMMERCE\\BACKEND\\Presentation\\Marketify.API\\Marketify.API.csproj": {}
+  },
+  "projects": {
+    "C:\\Users\\srira\\OneDrive\\Desktop\\E-COMMERCE\\BACKEND\\Core\\Marketify.Application\\Marketify.Application.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\srira\\OneDrive\\Desktop\\E-COMMERCE\\BACKEND\\Core\\Marketify.Application\\Marketify.Application.csproj",
+        "projectName": "Marketify.Application",
+        "projectPath": "C:\\Users\\srira\\OneDrive\\Desktop\\E-COMMERCE\\BACKEND\\Core\\Marketify.Application\\Marketify.Application.csproj",
+        "packagesPath": "C:\\Users\\srira\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\srira\\OneDrive\\Desktop\\E-COMMERCE\\BACKEND\\Core\\Marketify.Application\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\srira\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net7.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net7.0": {
+            "targetAlias": "net7.0",
+            "projectReferences": {
+              "C:\\Users\\srira\\OneDrive\\Desktop\\E-COMMERCE\\BACKEND\\Core\\Marketify.Domain\\Marketify.Domain.csproj": {
+                "projectPath": "C:\\Users\\srira\\OneDrive\\Desktop\\E-COMMERCE\\BACKEND\\Core\\Marketify.Domain\\Marketify.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net7.0": {
+          "targetAlias": "net7.0",
+          "dependencies": {
+            "FluentValidation": {
+              "target": "Package",
+              "version": "[11.5.1, )"
+            },
+            "Google.Apis.Auth": {
+              "target": "Package",
+              "version": "[1.60.0, )"
+            },
+            "MediatR.Extensions.Microsoft.AspNetCore": {
+              "target": "Package",
+              "version": "[6.0.0, )"
+            },
+            "Microsoft.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[7.0.4, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[7.0.20, 7.0.20]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[7.0.20, 7.0.20]"
+            },
+            {
+              "name": "Microsoft.WindowsDesktop.App.Ref",
+              "version": "[7.0.20, 7.0.20]"
+            }
+          ],
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.305\\RuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\srira\\OneDrive\\Desktop\\E-COMMERCE\\BACKEND\\Core\\Marketify.Domain\\Marketify.Domain.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\srira\\OneDrive\\Desktop\\E-COMMERCE\\BACKEND\\Core\\Marketify.Domain\\Marketify.Domain.csproj",
+        "projectName": "Marketify.Domain",
+        "projectPath": "C:\\Users\\srira\\OneDrive\\Desktop\\E-COMMERCE\\BACKEND\\Core\\Marketify.Domain\\Marketify.Domain.csproj",
+        "packagesPath": "C:\\Users\\srira\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\srira\\OneDrive\\Desktop\\E-COMMERCE\\BACKEND\\Core\\Marketify.Domain\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\srira\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net7.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net7.0": {
+            "targetAlias": "net7.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net7.0": {
+          "targetAlias": "net7.0",
+          "dependencies": {
+            "Microsoft.AspNetCore.Identity": {
+              "target": "Package",
+              "version": "[2.2.0, )"
+            },
+            "Microsoft.AspNetCore.Identity.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[7.0.4, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[7.0.20, 7.0.20]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[7.0.20, 7.0.20]"
+            },
+            {
+              "name": "Microsoft.WindowsDesktop.App.Ref",
+              "version": "[7.0.20, 7.0.20]"
+            }
+          ],
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.305\\RuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\srira\\OneDrive\\Desktop\\E-COMMERCE\\BACKEND\\Infrastructure\\Marketify.Infrastructure\\Marketify.Infrastructure.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\srira\\OneDrive\\Desktop\\E-COMMERCE\\BACKEND\\Infrastructure\\Marketify.Infrastructure\\Marketify.Infrastructure.csproj",
+        "projectName": "Marketify.Infrastructure",
+        "projectPath": "C:\\Users\\srira\\OneDrive\\Desktop\\E-COMMERCE\\BACKEND\\Infrastructure\\Marketify.Infrastructure\\Marketify.Infrastructure.csproj",
+        "packagesPath": "C:\\Users\\srira\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\srira\\OneDrive\\Desktop\\E-COMMERCE\\BACKEND\\Infrastructure\\Marketify.Infrastructure\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\srira\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net7.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net7.0": {
+            "targetAlias": "net7.0",
+            "projectReferences": {
+              "C:\\Users\\srira\\OneDrive\\Desktop\\E-COMMERCE\\BACKEND\\Core\\Marketify.Application\\Marketify.Application.csproj": {
+                "projectPath": "C:\\Users\\srira\\OneDrive\\Desktop\\E-COMMERCE\\BACKEND\\Core\\Marketify.Application\\Marketify.Application.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net7.0": {
+          "targetAlias": "net7.0",
+          "dependencies": {
+            "Azure.Storage.Blobs": {
+              "target": "Package",
+              "version": "[12.15.0, )"
+            },
+            "Microsoft.AspNetCore.Authentication.JwtBearer": {
+              "target": "Package",
+              "version": "[7.0.4, )"
+            },
+            "Microsoft.AspNetCore.Mvc.Abstractions": {
+              "target": "Package",
+              "version": "[2.2.0, )"
+            },
+            "Microsoft.AspNetCore.Mvc.Core": {
+              "target": "Package",
+              "version": "[2.2.5, )"
+            },
+            "QRCoder": {
+              "target": "Package",
+              "version": "[1.4.3, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[7.0.20, 7.0.20]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[7.0.20, 7.0.20]"
+            },
+            {
+              "name": "Microsoft.WindowsDesktop.App.Ref",
+              "version": "[7.0.20, 7.0.20]"
+            }
+          ],
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.305\\RuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\srira\\OneDrive\\Desktop\\E-COMMERCE\\BACKEND\\Infrastructure\\Marketify.Persistence\\Marketify.Persistence.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\srira\\OneDrive\\Desktop\\E-COMMERCE\\BACKEND\\Infrastructure\\Marketify.Persistence\\Marketify.Persistence.csproj",
+        "projectName": "Marketify.Persistence",
+        "projectPath": "C:\\Users\\srira\\OneDrive\\Desktop\\E-COMMERCE\\BACKEND\\Infrastructure\\Marketify.Persistence\\Marketify.Persistence.csproj",
+        "packagesPath": "C:\\Users\\srira\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\srira\\OneDrive\\Desktop\\E-COMMERCE\\BACKEND\\Infrastructure\\Marketify.Persistence\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\srira\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net7.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net7.0": {
+            "targetAlias": "net7.0",
+            "projectReferences": {
+              "C:\\Users\\srira\\OneDrive\\Desktop\\E-COMMERCE\\BACKEND\\Core\\Marketify.Application\\Marketify.Application.csproj": {
+                "projectPath": "C:\\Users\\srira\\OneDrive\\Desktop\\E-COMMERCE\\BACKEND\\Core\\Marketify.Application\\Marketify.Application.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net7.0": {
+          "targetAlias": "net7.0",
+          "dependencies": {
+            "Microsoft.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[7.0.4, )"
+            },
+            "Microsoft.EntityFrameworkCore.Tools": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[7.0.4, )"
+            },
+            "Microsoft.Extensions.DependencyInjection.Abstractions": {
+              "target": "Package",
+              "version": "[7.0.0, )"
+            },
+            "Npgsql.EntityFrameworkCore.PostgreSQL": {
+              "target": "Package",
+              "version": "[7.0.3, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[7.0.20, 7.0.20]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[7.0.20, 7.0.20]"
+            },
+            {
+              "name": "Microsoft.WindowsDesktop.App.Ref",
+              "version": "[7.0.20, 7.0.20]"
+            }
+          ],
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.305\\RuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\srira\\OneDrive\\Desktop\\E-COMMERCE\\BACKEND\\Infrastructure\\Marketify.SignalR\\Marketify.SignalR.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\srira\\OneDrive\\Desktop\\E-COMMERCE\\BACKEND\\Infrastructure\\Marketify.SignalR\\Marketify.SignalR.csproj",
+        "projectName": "Marketify.SignalR",
+        "projectPath": "C:\\Users\\srira\\OneDrive\\Desktop\\E-COMMERCE\\BACKEND\\Infrastructure\\Marketify.SignalR\\Marketify.SignalR.csproj",
+        "packagesPath": "C:\\Users\\srira\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\srira\\OneDrive\\Desktop\\E-COMMERCE\\BACKEND\\Infrastructure\\Marketify.SignalR\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\srira\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net7.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net7.0": {
+            "targetAlias": "net7.0",
+            "projectReferences": {
+              "C:\\Users\\srira\\OneDrive\\Desktop\\E-COMMERCE\\BACKEND\\Core\\Marketify.Application\\Marketify.Application.csproj": {
+                "projectPath": "C:\\Users\\srira\\OneDrive\\Desktop\\E-COMMERCE\\BACKEND\\Core\\Marketify.Application\\Marketify.Application.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net7.0": {
+          "targetAlias": "net7.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[7.0.20, 7.0.20]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[7.0.20, 7.0.20]"
+            },
+            {
+              "name": "Microsoft.WindowsDesktop.App.Ref",
+              "version": "[7.0.20, 7.0.20]"
+            }
+          ],
+          "frameworkReferences": {
+            "Microsoft.AspNetCore.App": {
+              "privateAssets": "none"
+            },
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.305\\RuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\srira\\OneDrive\\Desktop\\E-COMMERCE\\BACKEND\\Presentation\\Marketify.API\\Marketify.API.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\srira\\OneDrive\\Desktop\\E-COMMERCE\\BACKEND\\Presentation\\Marketify.API\\Marketify.API.csproj",
+        "projectName": "Marketify.API",
+        "projectPath": "C:\\Users\\srira\\OneDrive\\Desktop\\E-COMMERCE\\BACKEND\\Presentation\\Marketify.API\\Marketify.API.csproj",
+        "packagesPath": "C:\\Users\\srira\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\srira\\OneDrive\\Desktop\\E-COMMERCE\\BACKEND\\Presentation\\Marketify.API\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\srira\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net7.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net7.0": {
+            "targetAlias": "net7.0",
+            "projectReferences": {
+              "C:\\Users\\srira\\OneDrive\\Desktop\\E-COMMERCE\\BACKEND\\Core\\Marketify.Application\\Marketify.Application.csproj": {
+                "projectPath": "C:\\Users\\srira\\OneDrive\\Desktop\\E-COMMERCE\\BACKEND\\Core\\Marketify.Application\\Marketify.Application.csproj"
+              },
+              "C:\\Users\\srira\\OneDrive\\Desktop\\E-COMMERCE\\BACKEND\\Infrastructure\\Marketify.Infrastructure\\Marketify.Infrastructure.csproj": {
+                "projectPath": "C:\\Users\\srira\\OneDrive\\Desktop\\E-COMMERCE\\BACKEND\\Infrastructure\\Marketify.Infrastructure\\Marketify.Infrastructure.csproj"
+              },
+              "C:\\Users\\srira\\OneDrive\\Desktop\\E-COMMERCE\\BACKEND\\Infrastructure\\Marketify.Persistence\\Marketify.Persistence.csproj": {
+                "projectPath": "C:\\Users\\srira\\OneDrive\\Desktop\\E-COMMERCE\\BACKEND\\Infrastructure\\Marketify.Persistence\\Marketify.Persistence.csproj"
+              },
+              "C:\\Users\\srira\\OneDrive\\Desktop\\E-COMMERCE\\BACKEND\\Infrastructure\\Marketify.SignalR\\Marketify.SignalR.csproj": {
+                "projectPath": "C:\\Users\\srira\\OneDrive\\Desktop\\E-COMMERCE\\BACKEND\\Infrastructure\\Marketify.SignalR\\Marketify.SignalR.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net7.0": {
+          "targetAlias": "net7.0",
+          "dependencies": {
+            "FluentValidation": {
+              "target": "Package",
+              "version": "[11.5.1, )"
+            },
+            "FluentValidation.AspNetCore": {
+              "target": "Package",
+              "version": "[11.2.2, )"
+            },
+            "Microsoft.AspNetCore.OpenApi": {
+              "target": "Package",
+              "version": "[7.0.4, )"
+            },
+            "Microsoft.EntityFrameworkCore.Design": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[7.0.4, )"
+            },
+            "Serilog.AspNetCore": {
+              "target": "Package",
+              "version": "[6.1.0, )"
+            },
+            "Serilog.Sinks.PostgreSQL": {
+              "target": "Package",
+              "version": "[2.3.0, )"
+            },
+            "Serilog.Sinks.Seq": {
+              "target": "Package",
+              "version": "[5.2.2, )"
+            },
+            "Swashbuckle.AspNetCore": {
+              "target": "Package",
+              "version": "[6.5.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[7.0.20, 7.0.20]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Host.win-x64",
+              "version": "[7.0.20, 7.0.20]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[7.0.20, 7.0.20]"
+            },
+            {
+              "name": "Microsoft.WindowsDesktop.App.Ref",
+              "version": "[7.0.20, 7.0.20]"
+            }
+          ],
+          "frameworkReferences": {
+            "Microsoft.AspNetCore.App": {
+              "privateAssets": "none"
+            },
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.305\\RuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}
